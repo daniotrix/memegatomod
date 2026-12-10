@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "gato_jugador",
+  "version": "${version}",
+  "name": "Meme Gato",
+  "description": "Reemplaza el modelo del jugador por un gato 3D con esqueleto y animaciones (boxeo, caminar, correr, golpear).",
+  "authors": [
+    "daniotrix"
+  ],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.otrix.gato.GatoClient"
+    ]
+  },
+  "mixins": [
+    {
+      "config": "gato_jugador.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.2",
+    "java": ">=21"
+  },
+  "contact": {
+    "sources": "https://github.com/daniotrix/memegatomod"
+  },
+  "license": "CC0-1.0"
+}

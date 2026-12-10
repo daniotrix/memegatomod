@@ -1,0 +1,27 @@
+# gradle
+
+.gradle/
+build/
+out/
+classes/
+
+# eclipse
+
+*.launch
+
+# idea
+
+.idea/
+*.iml
+
+# vscode
+
+.vscode/
+
+# macOS
+
+.DS_Store
+
+# fabric
+
+run/
