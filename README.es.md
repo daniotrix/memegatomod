@@ -35,7 +35,7 @@ Los demás jugadores solo te ven como gato si también instalan el mod; si no, v
 
 ## Instalación
 
-Mira [MANUAL_INSTALACION.md](MANUAL_INSTALACION.md): instala Fabric para 1.21.2 y copia `BoxingCat-fabric-mc1.21.2-1.0.0.jar`, de la página de [Releases](https://github.com/daniotrix/memegatomod/releases), a tu carpeta `mods`.
+Mira [MANUAL_INSTALACION.md](MANUAL_INSTALACION.md): instala Fabric para 1.21.2 y copia `BoxingCat-fabric-mc1.21.2-1.0.0.jar`, de la página de [Releases](https://github.com/daniotrix/boxingcat/releases), a tu carpeta `mods`.
 
 ## Compilar y ejecutar
 
