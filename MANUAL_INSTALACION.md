@@ -1,4 +1,4 @@
-# Meme Gato — Manual de instalación
+# Boxing Cat — Manual de instalación
 
 Mod para **Minecraft Java Edition** que cambia tu personaje por un gato 3D con esqueleto y animaciones
 (boxeo al picar, caminar, correr, nadar, trepar, golpear y estar quieto). También cambia la mano en primera persona.
@@ -26,7 +26,7 @@ Qué NO funciona:
 
 ## 2. Qué hay en este repositorio
 
-- El `.jar` listo para jugar está en **Releases** (`gato_jugador-1.0.0.jar`).
+- El `.jar` listo para jugar está en **Releases** (`BoxingCat-fabric-mc1.21.2-1.0.0.jar`).
 - El resto es el código fuente (proyecto Gradle) para recompilar o modificar.
 
 ---
@@ -47,7 +47,7 @@ Qué NO funciona:
    | Windows | `%appdata%\.minecraft` |
    | Linux | `~/.minecraft` |
 
-2. Entra a la carpeta **`mods`** (créala si no existe) y copia ahí **`gato_jugador-1.0.0.jar`**. No lo descomprimas.
+2. Entra a la carpeta **`mods`** (créala si no existe) y copia ahí **`BoxingCat-fabric-mc1.21.2-1.0.0.jar`**. No lo descomprimas.
 3. Si ya tienes otros mods, deben ser para **1.21.2**. Un mod de otra versión impide que el juego abra.
 4. Abre el launcher, elige el perfil Fabric de 1.21.2 y pulsa **Jugar**.
 
@@ -96,7 +96,7 @@ Necesitas **JDK 21** y conexión a internet (la primera vez descarga Minecraft y
 ./gradlew build          # en Windows: gradlew.bat build
 ```
 
-El `.jar` queda en `build/libs/gato_jugador-1.0.0.jar`.
+El `.jar` queda en `build/libs/BoxingCat-fabric-mc1.21.2-1.0.0.jar`.
 
 Dónde está cada cosa:
 

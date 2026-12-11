@@ -1,6 +1,6 @@
 plugins { id 'fabric-loom' version '1.8-SNAPSHOT' }
 version = project.mod_version
-base { archivesName = 'gato_jugador' }
+base { archivesName = "BoxingCat-fabric-mc${project.minecraft_version}" }
 repositories { }
 dependencies {
     minecraft "com.mojang:minecraft:${project.minecraft_version}"

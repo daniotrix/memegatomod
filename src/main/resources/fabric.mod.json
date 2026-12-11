@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "gato_jugador",
   "version": "${version}",
-  "name": "Meme Gato",
-  "description": "Reemplaza el modelo del jugador por un gato 3D con esqueleto y animaciones (boxeo, caminar, correr, golpear).",
+  "name": "Boxing Cat",
+  "description": "Replaces the player with a rigged, animated 3D cat: boxing combos while you mine, plus walking, running, swimming and climbing animations. Client-side only.",
   "authors": [
     "daniotrix"
   ],
